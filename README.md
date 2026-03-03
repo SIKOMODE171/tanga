@@ -1,0 +1,2 @@
+# tanga
+for mi store
